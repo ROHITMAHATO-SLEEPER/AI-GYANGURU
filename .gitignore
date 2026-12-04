@@ -1,0 +1,62 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# ── Environment ────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── Node / SvelteKit ───────────────────────────────────────────
+node_modules/
+.svelte-kit/
+.vercel/
+build/
+dist/
+*.tsbuildinfo
+# Vite-generated timestamp config files (created during dev server startup)
+vite.config.ts.timestamp-*.mjs
+vite.config.js.timestamp-*.mjs
+
+# ── IDE ────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Alembic ────────────────────────────────────────────────────
+alembic/versions/*.pyc
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+/backend/.runtime-logs/request-timing/
+
+# ── Docker ────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ── Supabase local dev ────────────────────────────────────────
+supabase/.temp/
+supabase/.branches/
+
+# ── Root-level package files (Supabase CLI — not part of the app) ────
+/package.json
+/package-lock.json
+/node_modules/
